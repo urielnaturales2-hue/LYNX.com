@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LYNX Partylist</title>
+
+    <!-- League Spartan Font -->
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'League Spartan', sans-serif;
+            scroll-behavior:smooth;
+        }
+
+        body{
+            background-image:url("https://scx2.b-cdn.net/gfx/news/hires/2019/galaxy.jpg"); /* SECOND PICTURE */
+            background-size:cover;
+            background-attachment:fixed;
+
+            <img src="logo.png" alt="LYNX Logo" class="corner-logo">
+
+            
+        }
+
+        /* Navigation */
+
+        nav{
+            position:fixed;
+            width:100%;
+            top:0;
+            z-index:1000;
+            background:rgba(0,0,0,0.7);
+            backdrop-filter:blur(8px);
+            padding:20px 8%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .logo{
+            font-size:2rem;
+            font-weight:800;
+            color:silver;
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+            gap:30px;
+        }
+
+        nav a{
+            text-decoration:none;
+            color:white;
+            font-weight:600;
+        }
+
+        nav a:hover{
+            color:silver;
+        }
+
+        /* Homepage */
+
+.hero{
+    height:100vh;
+    background: url("https://scx2.b-cdn.net/gfx/news/hires/2019/galaxy.jpg") no-repeat center center;
+    background-size: cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    position:relative;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            inset:0;
+            background:rgba(0,0,0,0.45);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:1;
+        }
+
+        .hero h1{
+            font-size:5rem;
+            color:white;
+            text-shadow:0 0 20px #b8b8b8;
+        }
+
+        .vote-text{
+            position:absolute;
+            bottom:30px;
+            width:100%;
+            text-align:center;
+            font-size:1.8rem;
+            font-weight:700;
+            color:white;
+            text-shadow:0 0 15px silver;
+            z-index:2;
+        }
+
+        /* Sections */
+
+        section{
+            padding:100px 10%;
+        }
+
+        h2{
+            text-align:center;
+            font-size:3rem;
+            margin-bottom:40px;
+            color:white;
+            text-shadow:0 0 15px silver;
+        }
+
+        .content-box{
+            background:rgba(10,10,25,0.7);
+            border:1px solid rgba(255,255,255,0.2);
+            border-radius:20px;
+            padding:40px;
+            backdrop-filter:blur(10px);
+        }
+
+        p{
+            font-size:1.2rem;
+            line-height:1.8;
+            color:white;
+        }
+
+        /* Cards */
+
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:25px;
+        }
+
+        .card{
+            background:rgba(15,15,40,0.8);
+            border:1px solid rgba(255,255,255,0.2);
+            padding:30px;
+            border-radius:15px;
+            text-align:center;
+        }
+
+        .card h3{
+            color:silver;
+            margin-bottom:15px;
+        }
+
+        /* Video */
+
+        .video-box{
+            display:flex;
+            justify-content:center;
+        }
+
+        iframe{
+            width:900px;
+            max-width:100%;
+            height:500px;
+            border:none;
+            border-radius:20px;
+        }
+
+        footer{
+            text-align:center;
+            padding:30px;
+            background:rgba(0,0,0,0.8);
+            color:silver;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">LYNX</div>
+
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#candidates">Candidates</a></li>
+            <li><a href="#platforms">Platforms</a></li>
+            <li><a href="#credentials">Credentials</a></li>
+            <li><a href="#campaign">Video Campaign</a></a></li>
+        </ul>
+    </nav>
+
+    <!-- HOMEPAGE -->
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>LYNX PARTYLIST</h1>
+        </div>
+
+        <div class="vote-text">
+            VOTE FOR LYNX PARTYLIST AT JULY 17!
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+
+    <section id="about">
+        <h2>ABOUT LYNX PARTYLIST</h2>
+
+        <div class="content-box">
+            <p>
+                LYNX’ Partylist, inspired from one of the constellations from the northern sky is the name we chose to represent our party list. Just like the LYNX, we ought to shine and bring light to the community of St. Clare college, as responsible, dedicated, and disciplined student leaders.
+The constellation ‘LYNX’, named after the feline predator. It is a faint northern hemisphere constellation that is said that you would need the “eyes of a lynx” to see it. 
+
+        </div>
+    </section>
+
+    <!-- CANDIDATES -->
+
+    <section id="candidates">
+        <h2>CANDIDATES</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>President</h3>
+                <p>Uriel Naturales</p>
+            </div>
+
+            <div class="card">
+                <h3>Vice President (Internal)</h3>
+                <p>Marcus Ezekiel Casumpang</p>
+            </div>
+
+            <div class="card">
+                <h3>Vice President (External)</h3>
+                <p>Xyzsa Djamilia Devero</p>
+            </div>
+
+                        <div class="card">
+                <h3>Secretary</h3>
+                <p>Maria Jonimae Lopez</p>
+            </div>
+
+                        <div class="card">
+                <h3>Treasurer</h3>
+                <p>Emerald Aballe</p>
+            </div>
+
+                        <div class="card">
+                <h3>Auditor</h3>
+                <p>Princess Hyunghan Warain</p>
+            </div>
+
+                        <div class="card">
+                <h3>P.I.O (Female)</h3>
+                <p>Andrea Mhae Alcantara</p>
+            </div>
+
+                        <div class="card">
+                <h3>P.I.O (Male)</h3>
+                <p>Clarence Drew Oria</p>
+            </div>
+
+                        <div class="card">
+                <h3>P.O (Female)</h3>
+                <p>Aera Patricia Balocating</p>
+            </div>
+
+                        <div class="card">
+                <h3>P.O (Male)</h3>
+                <p>Curt Francis Nieto</p>
+            </div>
+
+                        <div class="card">
+                <h3>Grade 10 Representative</h3>
+                <p>Jariane Camiyl Villa</p>
+            </div>
+
+                        <div class="card">
+                <h3>Grade 9 Representative</h3>
+                <p>Zian Mulleno</p>
+            </div>
+
+                        <div class="card">
+                <h3>Grade 8 Representative</h3>
+                <p>Gianna Ghraxie Acupan</p>
+            </div>
+
+                        <div class="card">
+                <h3>Grade 7 Representative</h3>
+                <p>Xiomena Xiomara Devero</p>
+            </div>
+
+                        <div class="card">
+                <h3>Grade 6 Representative</h3>
+                <p>Marjaux Marithe Perreras</p>
+            </div>
+
+                        <div class="card">
+                <h3>Grade 5 Representative</h3>
+                <p>Maria Zephaniah De Lima</p>
+            </div>
+
+                        <div class="card">
+                <h3>Grade 4 Representative</h3>
+                <p>Arjohn Russel Morete</p>
+            </div>
+
+                        <div class="card">
+                <h3>Grade 3 Representative</h3>
+                <p>Gabriel Gavino</p>
+            </div>
+
+                        <div class="card">
+                <h3>Grade 2 Representative</h3>
+                <p>Yasmin Rafael</p>
+            </div>
+
+                        <div class="card">
+                <h3>Grade 1 Representative</h3>
+                <p>Dan Jonas Zachary Villarama</p>
+            </div>
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- PLATFORMS -->
+
+    <section id="platforms">
+        <h2>PLATFORMS</h2>
+
+        <div class="content-box">
+            <p>
+                - Bote to Bunga!:
+A project dedicated to recycling used plastic bottles donated by students to use for gardening. All bottles will be put in 1 container placed inside the school where it is accessible to all students, specifically junior high students.
+
+            </p>
+            <p>
+                - Printer ng bayan:
+Providing printing services for students who are not accessible to printers for school projects for prices as low as ₱2.00.
+<p>
+ -  Project: Student Voice:
+A project where students can freely share their suggestions, concerns, and ideas through a suggestion box or online form. Their feedback will be collected and presented to the student council to help improve the school community. 
+
+</p>
+
+            <p>
+              - Tao po, pabili po ng payo!:
+This project is designed for students who are experiencing academic burnout and stress. Ang layunin nito? Ay ang makapagbigay ng safe space kung saan ang mga mag-aaral ay malayang makapag vent ng kanilang problems– sa school man or pang personal. Here, everyone can freely release their saloobin without getting judged. Pabili po ng Payo is built on 3 values, accessibility, empathy, and community. Accessibility, help should be easy to reach and not hidden behind long processes. Empathy, every student deserves to be heard, understood, and valued. Community, because we grow stronger when we help and take care of each other.
+
+            </p>
+        </div>
+    </section>
+
+    <!-- VIDEO CAMPAIGN -->
+
+    <section id="credentials">
+        <h2>CREDENTIALS</h2>
+
+        <div class="video-box">
+            <iframe src="YOUR_VIDEO_LINK_HERE"></iframe>
+        </div>
+    </section>
+
+    <section id="campaign">
+        <h2>VIDEO CAMPAIGN</h2>
+
+        <div class="video-box">
+            <iframe src="YOUR_VIDEO_LINK_HERE"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 LYNX Partylist | St. Clare College of Caloocan
+    </footer>
+
+</body>
+</html>
